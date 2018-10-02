@@ -47,6 +47,7 @@
 
 |Release  |Upstream   | Backport  |                                               Subject|
 |---------|-----------|-----------|-------------------------------------------------------|
+|iommu/next|bee60e94a1e2|[4195eaef92cd](https://github.com/cavium/thunderx-linux/commit/4195eaef92cd)|iommu/iova: Optimise attempts to allocate iova from 32bit address range|
 |v4.17-rc6|[711702b57cc3](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=711702b57cc3)|[6d625b313736](https://github.com/cavium/thunderx-linux/commit/6d625b313736)|KVM: arm/arm64: VGIC/ITS save/restore: protect kvm\_read\_guest() calls|
 |v4.17-rc6|[bf308242ab98](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=bf308242ab98)|[05702baac530](https://github.com/cavium/thunderx-linux/commit/05702baac530)|KVM: arm/arm64: VGIC/ITS: protect kvm\_read\_guest() calls with SRCU lock|
 |v4.17-rc6|[9c4188762f7f](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=9c4188762f7f)|[34cd437892f7](https://github.com/cavium/thunderx-linux/commit/34cd437892f7)|KVM: arm/arm64: VGIC/ITS: Promote irq\_lock() in update\_affinity|
@@ -65,6 +66,7 @@
 
 |Release  |Upstream   | Backport  |                                               Subject|
 |---------|-----------|-----------|-------------------------------------------------------|
+|linux-ipmi/for-next|10042504ed92|[f2d3a1745782](https://github.com/cavium/thunderx-linux/commit/f2d3a1745782)|ipmi:ssif: Add support for multi\-part transmit messages > 2 parts|
 |v4.19-rc4|[0745dde62835](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=0745dde62835)|[ddd6b87bd054](https://github.com/cavium/thunderx-linux/commit/ddd6b87bd054)|ipmi: Fix I2C client removal in the SSIF driver|
 |v4.19-rc4|[2512e40e48d2](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=2512e40e48d2)|[2955c155bb95](https://github.com/cavium/thunderx-linux/commit/2955c155bb95)|ipmi: Rework SMI registration failure|
 |v4.18-rc1|[e86ee2d44b44](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=e86ee2d44b44)|[40600363515c](https://github.com/cavium/thunderx-linux/commit/40600363515c)|ipmi: Rework locking and shutdown for hot remove|
