@@ -1,6 +1,7 @@
 ## Backports for 4.16 kernel tree
 
 ### perf
+
 |Release  |Upstream   | Backport  |                                               Subject|
 |---------|-----------|-----------|-------------------------------------------------------|
 |v4.19-rc1|[b9b77222d4ff](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=b9b77222d4ff)|[d65d6855d968](https://github.com/cavium/thunderx-linux/commit/d65d6855d968)|perf vendor events arm64: Update ThunderX2 implementation defined pmu core events|
@@ -15,6 +16,7 @@
 |v4.17-rc1|[4c0ab1605205](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=4c0ab1605205)|[11796c4117ef](https://github.com/cavium/thunderx-linux/commit/11796c4117ef)|perf vendor events: Drop incomplete multiple mapfile support|
 
 ### ThunderX2 I2C
+
 |Release  |Upstream   | Backport  |                                               Subject|
 |---------|-----------|-----------|-------------------------------------------------------|
 |v4.18|[5eb173f5c8f3](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=5eb173f5c8f3)|[c5bc4177f7f7](https://github.com/cavium/thunderx-linux/commit/c5bc4177f7f7)|i2c: xlp9xx: Fix case where SSIF read transaction completes early|
@@ -27,6 +29,7 @@
 |v4.17-rc1|[c2a3b3cce8df](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=c2a3b3cce8df)|[152e63cd21a2](https://github.com/cavium/thunderx-linux/commit/152e63cd21a2)|i2c: xlp9xx: return ENXIO on slave address NACK|
 
 ### CPPC
+
 |Release  |Upstream   | Backport  |                                               Subject|
 |---------|-----------|-----------|-------------------------------------------------------|
 |v4.19-rc1|[33477d84c26b](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=33477d84c26b)|[1b82d469ba57](https://github.com/cavium/thunderx-linux/commit/1b82d469ba57)|cpufreq / CPPC: Add cpuinfo\_cur\_freq support for CPPC|
@@ -41,6 +44,7 @@
 |v4.17-rc1|[d29abc836843](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=d29abc836843)|[b679256bc6c1](https://github.com/cavium/thunderx-linux/commit/b679256bc6c1)|ACPI / CPPC: Update all pr\_(debug/err) messages to log the susbspace id|
 
 ### KVM/Other
+
 |Release  |Upstream   | Backport  |                                               Subject|
 |---------|-----------|-----------|-------------------------------------------------------|
 |v4.17-rc6|[711702b57cc3](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=711702b57cc3)|[6d625b313736](https://github.com/cavium/thunderx-linux/commit/6d625b313736)|KVM: arm/arm64: VGIC/ITS save/restore: protect kvm\_read\_guest() calls|
@@ -51,12 +55,14 @@
 |v4.17-rc5|[ae646f0b9ca1](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=ae646f0b9ca1)|[cfb9d7325ea7](https://github.com/cavium/thunderx-linux/commit/cfb9d7325ea7)|init: fix false positives in W\+X checking|
 
 ### PCI
+
 |Release  |Upstream   | Backport  |                                               Subject|
 |---------|-----------|-----------|-------------------------------------------------------|
 |v4.17-rc1|[204f4afa7ae5](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=204f4afa7ae5)|[ca9406b4bc1f](https://github.com/cavium/thunderx-linux/commit/ca9406b4bc1f)|PCI: Remove redundant probes for device reset support|
 |v4.17-rc1|[5b0764cac9f1](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=5b0764cac9f1)|[ecc427c8c1e4](https://github.com/cavium/thunderx-linux/commit/ecc427c8c1e4)|PCI: Probe for device reset support during enumeration|
 
 ### IPMI backports
+
 |Release  |Upstream   | Backport  |                                               Subject|
 |---------|-----------|-----------|-------------------------------------------------------|
 |v4.19-rc4|[0745dde62835](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=0745dde62835)|[ddd6b87bd054](https://github.com/cavium/thunderx-linux/commit/ddd6b87bd054)|ipmi: Fix I2C client removal in the SSIF driver|
@@ -79,6 +85,7 @@
 |v4.17-rc1|[f002612b9d86](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=f002612b9d86)|[50fd8b4047cf](https://github.com/cavium/thunderx-linux/commit/50fd8b4047cf)|ipmi\_ssif: Fix kernel panic at msg\_done\_handler|
 
 ### kexec/kdump fixes
+
 |Release  |Upstream   | Backport  |                                               Subject|
 |---------|-----------|-----------|-------------------------------------------------------|
 |v4.19-rc1|[2c870e61132c](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=2c870e61132c)|[8040fa9d9392](https://github.com/cavium/thunderx-linux/commit/8040fa9d9392)|arm64: fix ACPI dependencies|
@@ -89,6 +96,7 @@
 |v4.19-rc1|[50d7ba36b916](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=50d7ba36b916)|[b6395e41f7e8](https://github.com/cavium/thunderx-linux/commit/b6395e41f7e8)|arm64: export memblock\_reserve()d regions via /proc/iomem|
 
 ### PPTT
+
 |Release  |Upstream   | Backport  |                                               Subject|
 |---------|-----------|-----------|-------------------------------------------------------|
 |v4.18-rc4|[30998033f62a](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=30998033f62a)|[9329a6d801eb](https://github.com/cavium/thunderx-linux/commit/9329a6d801eb)|ACPI / PPTT: use ACPI ID whenever ACPI\_PPTT\_ACPI\_PROCESSOR\_ID\_VALID is set|
@@ -107,6 +115,7 @@
 |v4.18-rc1|[d529a18a61f3](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=d529a18a61f3)|[64cd1b06c8c3](https://github.com/cavium/thunderx-linux/commit/64cd1b06c8c3)|drivers: base: cacheinfo: move cache\_setup\_of\_node()|
 
 ### Not Upstream
+
 |Release  |Upstream   | Backport  |                                               Subject|
 |---------|-----------|-----------|-------------------------------------------------------|
 |na|none|[464788b66262](https://github.com/cavium/thunderx-linux/commit/464788b66262)|config: Update to new config that enables ARCH\_SUPPORTS\_ACPI|
@@ -121,6 +130,7 @@
 |ipmi|38aee662f3dd|[5f9dbb82b758](https://github.com/cavium/thunderx-linux/commit/5f9dbb82b758)|ipmi:ssif: Add support for multi\-part transmit messages > 2 parts|
 
 ### Early Silicon (Rev Ax) Errata
+
 |Release  |Upstream   | Backport  |                                               Subject|
 |---------|-----------|-----------|-------------------------------------------------------|
 |cavium|none|[6fb2dd30218a](https://github.com/cavium/thunderx-linux/commit/6fb2dd30218a)|ahci: thunderx2: Fix for errata that affects stop engine|
