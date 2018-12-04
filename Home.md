@@ -1,5 +1,18 @@
 ## Backports for 4.16 kernel tree
 
+### TPM
+
+|Release  |Upstream   | Backport  |                                               Subject|
+|---------|-----------|-----------|-------------------------------------------------------|
+|v4.17-rc1|[fac37c628fd5](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=fac37c628fd5)|[762d902dad3f](https://github.com/cavium/thunderx-linux/commit/762d902dad3f)|ima: Fix Kconfig to select TPM 2\.0 CRB interface|
+
+### USB
+
+|Release  |Upstream   | Backport  |                                               Subject|
+|---------|-----------|-----------|-------------------------------------------------------|
+|v4.20-rc4|[11644a765952](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=11644a765952)|[b3510dcce0d1](https://github.com/cavium/thunderx-linux/commit/b3510dcce0d1)|xhci: Add quirk to workaround the errata seen on Cavium Thunder\-X2 Soc|
+|v4.18-rc1|[36b6857932f3](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=36b6857932f3)|[e5c4b5cb36f4](https://github.com/cavium/thunderx-linux/commit/e5c4b5cb36f4)|xhci: Allow more than 32 quirks|
+
 ### perf
 
 |Release  |Upstream   | Backport  |                                               Subject|
@@ -47,7 +60,7 @@
 
 |Release  |Upstream   | Backport  |                                               Subject|
 |---------|-----------|-----------|-------------------------------------------------------|
-|iommu/next|bee60e94a1e2|[4195eaef92cd](https://github.com/cavium/thunderx-linux/commit/4195eaef92cd)|iommu/iova: Optimise attempts to allocate iova from 32bit address range|
+|v4.20-rc1|[bee60e94a1e2](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=bee60e94a1e2)|[4195eaef92cd](https://github.com/cavium/thunderx-linux/commit/4195eaef92cd)|iommu/iova: Optimise attempts to allocate iova from 32bit address range|
 |v4.17-rc6|[711702b57cc3](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=711702b57cc3)|[6d625b313736](https://github.com/cavium/thunderx-linux/commit/6d625b313736)|KVM: arm/arm64: VGIC/ITS save/restore: protect kvm\_read\_guest() calls|
 |v4.17-rc6|[bf308242ab98](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=bf308242ab98)|[05702baac530](https://github.com/cavium/thunderx-linux/commit/05702baac530)|KVM: arm/arm64: VGIC/ITS: protect kvm\_read\_guest() calls with SRCU lock|
 |v4.17-rc6|[9c4188762f7f](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=9c4188762f7f)|[34cd437892f7](https://github.com/cavium/thunderx-linux/commit/34cd437892f7)|KVM: arm/arm64: VGIC/ITS: Promote irq\_lock() in update\_affinity|
@@ -66,7 +79,8 @@
 
 |Release  |Upstream   | Backport  |                                               Subject|
 |---------|-----------|-----------|-------------------------------------------------------|
-|linux-ipmi/for-next|10042504ed92|[f2d3a1745782](https://github.com/cavium/thunderx-linux/commit/f2d3a1745782)|ipmi:ssif: Add support for multi\-part transmit messages > 2 parts|
+|v4.20-rc1|[0711e8c1b457](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=0711e8c1b457)|[d301f33fff94](https://github.com/cavium/thunderx-linux/commit/d301f33fff94)|ipmi: Fix timer race with module unload|
+|v4.20-rc1|[10042504ed92](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=10042504ed92)|[f2d3a1745782](https://github.com/cavium/thunderx-linux/commit/f2d3a1745782)|ipmi:ssif: Add support for multi\-part transmit messages > 2 parts|
 |v4.19-rc4|[0745dde62835](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=0745dde62835)|[ddd6b87bd054](https://github.com/cavium/thunderx-linux/commit/ddd6b87bd054)|ipmi: Fix I2C client removal in the SSIF driver|
 |v4.19-rc4|[2512e40e48d2](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=2512e40e48d2)|[2955c155bb95](https://github.com/cavium/thunderx-linux/commit/2955c155bb95)|ipmi: Rework SMI registration failure|
 |v4.18-rc1|[e86ee2d44b44](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=e86ee2d44b44)|[40600363515c](https://github.com/cavium/thunderx-linux/commit/40600363515c)|ipmi: Rework locking and shutdown for hot remove|
@@ -129,7 +143,6 @@
 |cavium|none|[5145b30795d6](https://github.com/cavium/thunderx-linux/commit/5145b30795d6)|ThunderX2: Add Cavium ThunderX2 SoC UNCORE PMU driver|
 |cavium|none|[f54f4d00ce6d](https://github.com/cavium/thunderx-linux/commit/f54f4d00ce6d)|perf: uncore: Adding documentation for ThunderX2 pmu uncore driver|
 |cavium|none|[b34928b49a54](https://github.com/cavium/thunderx-linux/commit/b34928b49a54)|kernel: crash: add handler for 'crashkernel=auto' value|
-|ipmi|38aee662f3dd|[5f9dbb82b758](https://github.com/cavium/thunderx-linux/commit/5f9dbb82b758)|ipmi:ssif: Add support for multi\-part transmit messages > 2 parts|
 
 ### Early Silicon (Rev Ax) Errata
 
